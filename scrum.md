@@ -51,7 +51,7 @@ Product Owners | Διεύθυνση Ηλεκτρονικής Διακυβέρν�
 
 **Καταγραφή Απαιτήσεων**
 
-https://git.minedu.gov.gr/itminedu/wso2_esb/wiki/analysis
+https://git.minedu.gov.gr/itminedu/wso2_esb/wiki/Analysis
 
 **Διαχείριση Έργου Redmine**
 
