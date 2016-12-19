@@ -31,7 +31,7 @@ Product Owners | Διεύθυνση Ηλεκτρονικής Διακυβέρν�
 || Θεόδωρος Καρούνος |
 || Απόστολος Αναγνωστόπουλος |
 
-**Υποστηρικτικό Υλικό** : http://ostmgmt.minedu.gov.gr/projects/wso2_esb/wiki
+**Υποστηρικτικό Υλικό** : http://ostmgmt.minedu.gov.gr/projects/wos2_esb/wiki
 
 **Scrum Meetings**
 
