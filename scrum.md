@@ -56,7 +56,7 @@ https://git.minedu.gov.gr/itminedu/wso2_esb/wikis/analysis
 
 **Διαχείριση Έργου Redmine**
 
-http://ostmgmt.minedu.gov.gr/projects/wso2_esb/wiki
+http://ostmgmt.minedu.gov.gr/projects/wos2_esb/wiki
 
 **Αποθετήριο Έργου**
 
